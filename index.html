@@ -1,14 +1,62 @@
-
 <!DOCTYPE html>
 <html>
   <head>
     <meta charset="utf-8">
     <title>Change Calculator</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma@1.0.4/css/bulma.min.css">
+    <link rel="stylesheet" href="styles.css">
   </head>
-  <body>
-    <!-- Write your markup here -->
-
-    <!-- Don't forget to add your <script> tag here -->
-
+  <body class="m-4 p-6">
+    <script src="main.js" charset="utf-8"></script>
+    <h1 class="title is-1 has-text-centered">Change Calculator</h1>
+    <div class="columns is-8 is-centered">
+      <div class="column content is-narrow is-medium has-text-right">
+        <label for="amount-due">Sale Total -></label>
+        <input id="amount-due" type="text" inputmode="numeric" maxlength="8"><p></p>
+        <label for="amount-received">Cash Given -></label>
+        <input id="amount-received" type="text" inputmode="numeric" maxlength="8"><p></p>
+        <label for="calculate-change">Calculate Change -></label>
+        <button id="calculate-change" class="button is-light is-outlined is-rounded" onclick=calculateChange()>Calculate!</button>
+      </div>
+      <div class="column content is-narrow has-text-left">
+        <h3 class="is-underlined">CHANGE DUE:</h3>
+        <h1 id="change-due" class="pl-5"></h1>
+      </div>
+    </div>
+    <p id="dollars-output" class="is-hidden"></p>
+    <div id="currency" class="columns is-centered has-text-centered is-vcentered">
+      <div id="twenty-col" class="column is-narrow is-hidden">
+        <img src="images/dollar-20.png"><p></p>
+        <label for="twenty-output">$20 bills:</label><p id="twenty-output"></p>
+      </div>
+      <div id="ten-col" class="column is-narrow is-hidden">
+        <img src="images/dollar-10.png"><p></p>
+        <label for="ten-output">$10 bills:</label><p id="ten-output"></p>
+      </div>
+      <div id="five-col" class="column is-narrow is-hidden">
+        <img src="images/dollar-05.png"><p></p>
+        <label for="five-output">$5 bills:</label><p id="five-output"></p>
+      </div>
+      <div id="one-col" class="column is-narrow is-hidden">
+        <img src="images/dollar-01.png"><p></p>
+        <label for="one-output">$1 bills:</label><p id="one-output"></p>
+      </div>
+      <div id="quarters-col" class="column is-narrow is-hidden">
+        <img src="images/quarter.png"><p></p>
+        <label for="quarters-output">Quarters:</label><p id="quarters-output"></p>
+      </div>
+      <div id="dimes-col" class="column is-narrow is-hidden">
+        <img src="images/dime.png"><p></p>
+        <label for="dimes-output">Dimes:</label><p id="dimes-output"></p>
+      </div>
+      <div id="nickels-col" class="column is-narrow is-hidden">
+        <img src="images/nickel.png"><p></p>
+        <label for="nickels-output">Nickels:</label><p id="nickels-output"></p>
+      </div>
+      <div id="pennies-col" class="column is-narrow is-hidden">
+        <img src="images/penny.png"><p></p>
+        <label for="pennies-output">Pennies:</label><p id="pennies-output"></p>
+      </div>
+    </div>
   </body>
 </html>

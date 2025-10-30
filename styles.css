@@ -1,0 +1,12 @@
+#currency {
+    transform: translateX(60vw);
+    transition: transform 2s ease-out;
+}
+
+#currency.active {
+    transform: translateX(0);
+}
+
+.reset {
+    transition: none !important;
+}
